@@ -8,7 +8,7 @@ Link to live app:
 
 ## Getting started
 
-Open `index_v3.html` in a modern browser. No installation, dependencies, network connection or build process is required. For GitHub Pages, upload the file as `index.html` (or retain the versioned filename and visit it directly), then enable Pages for the repository branch.
+Open `index.html` in a modern browser. No installation, dependencies, network connection or build process is required. For GitHub Pages, upload the file as `index.html` (or retain the versioned filename and visit it directly), then enable Pages for the repository branch.
 
 ## Three cumulative levels
 
