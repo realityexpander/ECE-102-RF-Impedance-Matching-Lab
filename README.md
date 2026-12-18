@@ -16,6 +16,8 @@ Open `index.html` in a modern browser. No installation, dependencies, network co
 2. **Physical transmission line:** coax geometry, dielectric presets, conductivity, attenuation, breakdown and thermal estimates, movable scope probe and a second impedance section.
 3. **Advanced RF engineering:** complex loads, quarter-wave and lumped matching networks, ideal transformer, S-parameter frequency sweep, Smith chart and ideal TDR echo experiment.
 
+Link to conversation: https://chatgpt.com/share/6b25a524-0348-83ea-8413-ce7597943dee
+
 ## v3 — Layout update
 
 The collapsible Standing waves · voltage and current panel is now directly beneath the dual-channel oscilloscope, in the same column. The coaxial trade-off graph remains beside the oscilloscope on wide screens. Simulation behavior is unchanged.
