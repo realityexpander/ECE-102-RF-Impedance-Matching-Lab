@@ -4,7 +4,7 @@ An interactive, self-contained RF transmission-line laboratory by Chris Athanas.
 
 <img width="839" alt="image" src="https://github.com/user-attachments/assets/f9309a5a-26b1-48ce-99dc-2ceb5669f7d9" />
 
-Link to live app: 
+Link to live app: https://realityexpander.github.io/ECE-102-RF-Impedance-Matching-Lab/
 
 ## Getting started
 
