@@ -2,6 +2,10 @@
 
 An interactive, self-contained RF transmission-line laboratory by Chris Athanas.
 
+<img width="839" alt="image" src="https://github.com/user-attachments/assets/f9309a5a-26b1-48ce-99dc-2ceb5669f7d9" />
+
+Link to live app: 
+
 ## Getting started
 
 Open `index_v3.html` in a modern browser. No installation, dependencies, network connection or build process is required. For GitHub Pages, upload the file as `index.html` (or retain the versioned filename and visit it directly), then enable Pages for the repository branch.
